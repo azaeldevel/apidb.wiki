@@ -6,7 +6,7 @@ La manara mas rapida es usando el comando <b>apidbgen</b> con la siguiente salid
 <b>Tipo de Servidor de DB</b>:mysql<br>
 <b>Servidor</b>:192.168.0.101<br>
 <b>Puerto de servidor</b>:3306<br>
-<b>Nombre de Base de Datos</b>:business.alpha<br>
+<b>Nombre de Base de Datos</b>:mydbtest<br>
 <b>Usuario</b>:develop<br>
 <b>Conatraseña</b>:123456<br>
 Generando atributos para...<br>
